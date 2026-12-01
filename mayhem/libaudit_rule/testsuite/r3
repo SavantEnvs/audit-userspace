@@ -1,0 +1,9 @@
+msgtype=USER_LOGIN
+exe=/usr/bin/su
+path
+x86_64
+SYSCALL
+always
+exit
+EACCES
+all

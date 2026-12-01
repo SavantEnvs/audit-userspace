@@ -1,0 +1,10 @@
+project: savantenvs/audit-userspace
+target: aureport
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/aureport/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/aureport -if @@
+    timeout: 5

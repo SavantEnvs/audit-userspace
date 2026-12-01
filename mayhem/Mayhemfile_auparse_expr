@@ -1,0 +1,11 @@
+project: savantenvs/audit-userspace
+target: auparse_expr
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/auparse_expr/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_auparse_expr
+    libfuzzer: true
+    timeout: 5

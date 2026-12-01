@@ -1,0 +1,10 @@
+project: savantenvs/audit-userspace
+target: aulast
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/aulast/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/aulast -f @@
+    timeout: 5

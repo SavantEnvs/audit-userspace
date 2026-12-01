@@ -1,0 +1,11 @@
+project: savantenvs/audit-userspace
+target: plugin_config
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plugin_config/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_plugin_config
+    libfuzzer: true
+    timeout: 5
